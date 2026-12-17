@@ -4,7 +4,7 @@ Cambios de la landing de barrilete-kit (`index.html`, `docs.html`, `probar.html`
 
 Cada PR que cambia la landing agrega su entrada en `[Sin publicar]`. **Publicar una versión** (lo pide una persona): `[Sin publicar]` pasa a `## [AAAA-MM-DD]` y, después del merge, un agente la publica en [rls.fyi](https://rls.fyi) con la herramienta `publish_release` del servidor `rlsfyi` (`.mcp.json`; la clave sale de `RLSFYI_API_KEY` en el entorno): `project` es `barrilete-kit`, `version` es la fecha, y `summary` y `changes` salen de esa sección. Este archivo es la fuente: rls.fyi publica una copia.
 
-## [Sin publicar]
+## [2026-12-17]
 
 ### Agregado
 
